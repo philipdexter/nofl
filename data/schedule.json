@@ -3057,7 +3057,8 @@
       "venue": "Highmark Stadium",
       "location": "Orchard Park, NY",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=F69kepglAY0"
     },
     {
       "id": "401873068",
@@ -3147,7 +3148,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=VFJ5DTTNN9A"
     },
     {
       "id": "401873074",
@@ -4860,5 +4862,5 @@
       "note": "Flex Game: 1/9 or 1/10"
     }
   ],
-  "recapsUpdatedAt": "2026-11-18T10:35:55+00:00"
+  "recapsUpdatedAt": "2026-11-23T06:32:41+00:00"
 }
