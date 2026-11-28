@@ -3284,7 +3284,8 @@
       "venue": "Highmark Stadium",
       "location": "Orchard Park, NY",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=WDYynoHb2Bs"
     },
     {
       "id": "401873083",
@@ -4862,5 +4863,5 @@
       "note": "Flex Game: 1/9 or 1/10"
     }
   ],
-  "recapsUpdatedAt": "2026-11-23T06:32:41+00:00"
+  "recapsUpdatedAt": "2026-11-28T18:51:06+00:00"
 }
