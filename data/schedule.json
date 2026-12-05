@@ -3360,7 +3360,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=rNUTGdo8t0Q"
     },
     {
       "id": "401873089",
@@ -3450,7 +3451,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=4y8FKixkDjA"
     },
     {
       "id": "401873094",
@@ -4863,5 +4865,5 @@
       "note": "Flex Game: 1/9 or 1/10"
     }
   ],
-  "recapsUpdatedAt": "2026-11-28T18:51:06+00:00"
+  "recapsUpdatedAt": "2026-12-05T10:51:18+00:00"
 }
