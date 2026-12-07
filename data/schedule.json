@@ -3557,7 +3557,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=q3QIHoo82js"
     },
     {
       "id": "401873101",
@@ -3647,7 +3648,8 @@
       "venue": "Gillette Stadium",
       "location": "Foxborough, MA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=i4tYnf3BbyY"
     },
     {
       "id": "401873107",
@@ -4865,5 +4867,5 @@
       "note": "Flex Game: 1/9 or 1/10"
     }
   ],
-  "recapsUpdatedAt": "2026-12-05T10:51:18+00:00"
+  "recapsUpdatedAt": "2026-12-07T07:28:46+00:00"
 }
