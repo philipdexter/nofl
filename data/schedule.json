@@ -3860,7 +3860,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=KFD5SqnV2Aw"
     },
     {
       "id": "401873120",
@@ -3890,7 +3891,8 @@
       "venue": "Lambeau Field",
       "location": "Green Bay, WI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=sQO1lJJYIYc"
     },
     {
       "id": "401873123",
@@ -4868,5 +4870,5 @@
       "note": "Flex Game: 1/9 or 1/10"
     }
   ],
-  "recapsUpdatedAt": "2026-12-11T21:28:24+00:00"
+  "recapsUpdatedAt": "2026-12-15T21:40:19+00:00"
 }
