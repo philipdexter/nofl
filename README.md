@@ -32,8 +32,8 @@ block `fetch()` for JSON when an HTML file is opened directly from disk.
 
 The site uses only relative asset paths, so it works at a project URL such as
 `https://philipdexter.github.io/nofl/`. In the repository's **Settings → Pages**,
-choose **Deploy from a branch**, select `main` and `/ (root)`, then save. No
-build step or GitHub Actions workflow is required.
+choose **GitHub Actions** as the publishing source. The workflow publishes
+the static site on every push to `main` and after each scheduled recap update.
 
 ## Update the schedule
 
@@ -70,3 +70,12 @@ title or upload date. Existing links are skipped, so it is safe to run every
 Monday morning. Use `--dry-run` to search without changing the schedule,
 `--team` (repeatable) to limit the teams, or `--refresh` to re-check existing
 links.
+
+### Nightly recap updates
+
+The GitHub Actions workflow runs daily at 06:17 UTC. It installs `yt-dlp` and
+Deno, searches for new Buffalo Bills, New England Patriots and New York Giants
+recaps, checks the schedule for spoilers, commits new links and deploys the site.
+You can also run **Update recaps and publish NOFL** manually from the Actions tab.
+The optional YouTube verification input performs a dry-run search for an existing
+recap to check that the search tool works on the hosted runner.

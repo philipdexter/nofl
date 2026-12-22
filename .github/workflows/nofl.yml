@@ -1,0 +1,105 @@
+name: Update recaps and publish NOFL
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      verify_youtube:
+        description: Test YouTube search against an existing recap
+        type: boolean
+        default: false
+
+concurrency:
+  group: nofl-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        if: github.event_name != 'push'
+        with:
+          python-version: '3.12'
+
+      - uses: denoland/setup-deno@v2
+        if: github.event_name != 'push'
+        with:
+          deno-version: v2.x
+
+      - name: Install YouTube search tool
+        if: github.event_name != 'push'
+        run: python -m pip install --upgrade 'yt-dlp[default]'
+
+      - name: Verify YouTube search
+        if: github.event_name == 'workflow_dispatch' && inputs.verify_youtube
+        run: python scripts/update_recaps.py --team BUF --refresh --dry-run --limit 1
+
+      - name: Update recap links
+        if: github.event_name != 'push'
+        run: |
+          status=0
+          python scripts/update_recaps.py --team BUF --team NE --team NYG || status=$?
+          if [ "$status" -eq 2 ]; then
+            echo '::warning::Some recaps could not be verified and will be retried on the next run.'
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
+
+      - name: Check spoiler-free schedule
+        run: python3 scripts/check_spoilers.py
+
+      - name: Commit new links
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -- data/schedule.json; then
+            echo 'No new recap links to commit.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/schedule.json
+          git commit -m 'Update NFL recap links'
+          git push origin HEAD:main
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare static site
+        run: |
+          mkdir -p "$RUNNER_TEMP/nofl-site"
+          cp -R index.html assets data .nojekyll "$RUNNER_TEMP/nofl-site/"
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/nofl-site
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
