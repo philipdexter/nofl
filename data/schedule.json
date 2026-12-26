@@ -4195,7 +4195,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=TXUpESg0_fE"
     },
     {
       "id": "401873143",
@@ -4873,5 +4874,5 @@
       "note": "Flex Game: 1/9 or 1/10"
     }
   ],
-  "recapsUpdatedAt": "2026-12-22T11:09:51+00:00"
+  "recapsUpdatedAt": "2026-12-26T10:52:35+00:00"
 }
