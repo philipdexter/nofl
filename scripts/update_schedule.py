@@ -7,7 +7,7 @@ Usage:
       --preseason-input /path/to/preseason-week-1.json
 
 Without inputs, the script downloads the Hall of Fame game, all three preseason
-weeks, and each regular-season week from ESPN's public scoreboard endpoint.
+weeks, the regular season, and available playoff rounds from ESPN's public scoreboard endpoint.
 Only future-facing schedule fields are retained. Scores, records, status,
 winner flags, and result links are never written.
 """
@@ -24,6 +24,7 @@ from datetime import datetime, timezone
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "schedule.json"
 SEASON = 2026
+PLAYOFF_ROUNDS = {1: "Wild Card", 2: "Divisional Round", 3: "Conference Championships", 4: "Super Bowl"}
 ENDPOINT = (
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
     "?seasontype={season_type}&week={week}&dates={season}"
@@ -42,6 +43,8 @@ def fetch_week(week: int, season_type: int) -> dict:
 def week_label(phase: str, week: int) -> str:
     if phase == "preseason":
         return "Hall of Fame" if week == 1 else f"Preseason {week - 1}"
+    if phase == "postseason":
+        return PLAYOFF_ROUNDS[week]
     return f"Week {week}"
 
 
@@ -52,22 +55,31 @@ def games_from_scoreboard(payload: dict, week: int, phase: str) -> list[dict]:
         competitors = {team["homeAway"]: team for team in competition["competitors"]}
         away = competitors["away"]["team"]
         home = competitors["home"]["team"]
-        venue = competition.get("venue", {})
+        # ESPN can list the Super Bowl in week 4 or 5 depending on the Pro Bowl.
+        if phase == "postseason" and week >= 4:
+            if not any("super bowl" in note.get("headline", "").lower() for note in competition.get("notes", [])):
+                continue
+        venue = competition.get("venue") or {}
         address = venue.get("address", {})
         broadcasts = [
             name
             for item in competition.get("broadcasts", [])
             for name in item.get("names", [])
         ]
-        notes = [note.get("headline", "") for note in competition.get("notes", [])]
+        # Completed games can have editorial notes. Publish schedule information only.
+        notes = [note.get("headline", "") for note in competition.get("notes", [])
+                 if note.get("headline", "").startswith("Flex Game:")]
         status = competition.get("status", {}).get("type", {})
         games.append(
             normalize_game(
                 {
                     "id": event["id"],
-                    "week": week,
+                    "week": min(week, 4) if phase == "postseason" else week,
                     "startTimeUTC": event.get("date"),
-                    "timeValid": not status.get("description", "").upper().startswith("TBD"),
+                    "timeValid": (
+                        competition.get("timeValid", True)
+                        and not status.get("description", "").upper().startswith("TBD")
+                    ),
                     "matchup": {
                         "away": {
                             "abbreviation": away["abbreviation"],
@@ -99,7 +111,7 @@ def games_from_scoreboard(payload: dict, week: int, phase: str) -> list[dict]:
 def normalize_game(game: dict, phase: str = "regular") -> dict:
     matchup = game["matchup"]
     venue = game.get("venue") or {}
-    valid_time = bool(game.get("timeValid", True))
+    valid_time = bool(game.get("startTimeUTC") and game.get("timeValid", True))
     return {
         "id": str(game["id"]),
         "seasonType": phase,
@@ -134,6 +146,7 @@ def main() -> None:
     parser.add_argument("--preseason-input", type=pathlib.Path, action="append", default=[])
     args = parser.parse_args()
 
+    existing_bundle = {}
     existing_recaps = {}
     recaps_updated_at = None
     if OUTPUT.exists():
@@ -157,22 +170,33 @@ def main() -> None:
             games.extend(games_from_scoreboard(fetch_week(week, 1), week, "preseason"))
         for week in range(1, 19):
             games.extend(games_from_scoreboard(fetch_week(week, 2), week, "regular"))
-        source = "ESPN public scoreboard API; verified against NFL.com"
+        for week in range(1, 6):
+            games.extend(games_from_scoreboard(fetch_week(week, 3), week, "postseason"))
+        source = "ESPN public scoreboard API"
 
+    phases = ["preseason", "regular", "postseason"]
     games.sort(
         key=lambda game: (
-            0 if game["seasonType"] == "preseason" else 1,
+            phases.index(game["seasonType"]),
             game["week"],
             game["kickoff"] or "9999",
             game["home"],
         )
     )
+    if not args.input and existing_bundle:
+        # A partial scoreboard response must not erase published games or recaps.
+        missing = {g["id"] for g in existing_bundle["games"]} - {g["id"] for g in games}
+        if missing:
+            raise ValueError(f"Schedule is missing {len(missing)} previously published games")
     for game in games:
         if game["id"] in existing_recaps:
             game["recapUrl"] = existing_recaps[game["id"]]
+    if games == existing_bundle.get("games"):
+        print("Schedule unchanged.")
+        return
     bundle = {
         "season": SEASON,
-        "seasonTypes": ["preseason", "regular"],
+        "seasonTypes": [phase for phase in phases if any(g["seasonType"] == phase for g in games)],
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "source": source,
         "gameCount": len(games),

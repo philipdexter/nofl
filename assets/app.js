@@ -47,9 +47,6 @@ const elements = {
   densityButton: document.querySelector("#density-button"),
   shareButton: document.querySelector("#share-button"),
   todayButton: document.querySelector("#today-button"),
-  previousWeek: document.querySelector("#previous-week"),
-  nextWeek: document.querySelector("#next-week"),
-  weekTrack: document.querySelector("#week-track"),
   weekRange: document.querySelector("#week-range"),
   scheduleHeading: document.querySelector("#schedule-heading"),
   gameCount: document.querySelector("#game-count"),
@@ -61,12 +58,9 @@ const elements = {
 };
 
 let schedule = [];
-let state = {
+const state = {
   teams: [],
-  phase: "regular",
   includePreseason: false,
-  week: 1,
-  allWeeks: false,
   view: "all",
   timezone: "local",
   compact: false,
@@ -75,10 +69,11 @@ let state = {
 function loadPreferences() {
   try {
     const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-    state = { ...state, ...stored };
+    for (const key of Object.keys(state)) {
+      if (Object.hasOwn(stored, key)) state[key] = stored[key];
+    }
     // Migrate preferences saved by the original single-team version.
     if (!Array.isArray(stored.teams) && TEAMS[stored.team]) state.teams = [stored.team];
-    delete state.team;
   } catch {
     // A broken preference should never break the schedule.
   }
@@ -88,58 +83,21 @@ function loadPreferences() {
   if (queryTeams) {
     state.teams = [...new Set(queryTeams.split(",").filter((code) => TEAMS[code]))];
   }
-  if (query.has("week")) state.week = clamp(Number(query.get("week")), 1, 18);
-  if (query.get("weeks") === "all") state.allWeeks = true;
-  if (["all", "team", "primetime", "international"].includes(query.get("view"))) {
-    state.view = query.get("view");
-  }
-  if (["preseason", "regular"].includes(query.get("phase"))) {
-    state.phase = query.get("phase");
-    if (state.phase === "preseason") state.includePreseason = true;
-  }
+  if (query.has("view")) state.view = query.get("view");
   if (query.get("preseason") === "1") state.includePreseason = true;
   if (["local", "America/New_York"].includes(query.get("tz"))) state.timezone = query.get("tz");
   if (query.get("compact") === "1") state.compact = true;
   state.teams = [...new Set((state.teams || []).filter((code) => TEAMS[code]))];
-  if (!state.includePreseason && state.phase === "preseason") state.phase = "regular";
-  state.week = clamp(state.week, 1, state.phase === "preseason" ? 4 : 18);
+  if (state.view !== "team" || !state.teams.length) state.view = "all";
 }
 
 function savePreferences() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
 }
 
-function clamp(value, min, max) {
-  return Number.isFinite(value) ? Math.min(max, Math.max(min, value)) : min;
-}
-
+const localZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
 function getTimeZone() {
-  return state.timezone === "local" ? Intl.DateTimeFormat().resolvedOptions().timeZone : state.timezone;
-}
-
-function getCurrentSchedulePosition() {
-  const now = new Date();
-  const futureGames = schedule.filter(
-    (game) => (state.includePreseason || game.seasonType === "regular") && game.kickoff && new Date(game.kickoff) >= now,
-  );
-  if (futureGames.length) return { phase: futureGames[0].seasonType, week: futureGames[0].week };
-  return { phase: "regular", week: 18 };
-}
-
-function schedulePeriods() {
-  const preseason = [
-    { phase: "preseason", week: 1, short: "HOF", label: "Hall of Fame Weekend" },
-    { phase: "preseason", week: 2, short: "PW1", label: "Preseason Week 1" },
-    { phase: "preseason", week: 3, short: "PW2", label: "Preseason Week 2" },
-    { phase: "preseason", week: 4, short: "PW3", label: "Preseason Week 3" },
-  ];
-  const regular = Array.from({ length: 18 }, (_, index) => ({
-    phase: "regular",
-    week: index + 1,
-    short: `W${index + 1}`,
-    label: `Week ${index + 1}`,
-  }));
-  return state.includePreseason ? [...preseason, ...regular] : regular;
+  return state.timezone === "local" ? localZone : state.timezone;
 }
 
 function logoPath(code) {
@@ -165,63 +123,10 @@ function populateTeamPicker() {
     });
 }
 
-function renderWeekNavigation() {
-  elements.weekTrack.replaceChildren();
-  const fragment = document.createDocumentFragment();
-  const allButton = document.createElement("button");
-  allButton.type = "button";
-  allButton.className = "week-button week-button-all";
-  allButton.dataset.week = "all";
-  allButton.textContent = "ALL";
-  allButton.setAttribute("aria-label", `View all ${state.includePreseason ? "preseason and regular-season" : "regular-season"} weeks`);
-  allButton.addEventListener("click", () => setAllWeeks());
-  fragment.append(allButton);
-  schedulePeriods().forEach(({ phase, week, short, label }) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "week-button";
-    button.dataset.phase = phase;
-    button.dataset.week = String(week);
-    button.textContent = short;
-    button.setAttribute("aria-label", label);
-    button.addEventListener("click", () => setWeek(phase, week));
-    fragment.append(button);
-  });
-  elements.weekTrack.append(fragment);
-}
-
-function setWeek(phase, week) {
-  state.allWeeks = false;
-  state.phase = phase;
-  state.week = clamp(week, 1, phase === "preseason" ? 4 : 18);
-  savePreferences();
-  render();
-  const active = elements.weekTrack.querySelector(`[data-phase="${state.phase}"][data-week="${state.week}"]`);
-  active?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-}
-
-function setAllWeeks() {
-  state.allWeeks = true;
-  savePreferences();
-  render();
-  elements.weekTrack.querySelector('[data-week="all"]')?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-}
-
 function setIncludePreseason(include) {
   state.includePreseason = include;
-  if (!include && state.phase === "preseason") {
-    state.phase = "regular";
-    state.week = 1;
-  }
   savePreferences();
   render();
-}
-
-function moveWeek(offset) {
-  const periods = schedulePeriods();
-  const index = periods.findIndex((period) => period.phase === state.phase && period.week === state.week);
-  const target = periods[index + offset];
-  if (target) setWeek(target.phase, target.week);
 }
 
 function toggleTeam(code) {
@@ -229,6 +134,7 @@ function toggleTeam(code) {
   state.teams = state.teams.includes(code)
     ? state.teams.filter((teamCode) => teamCode !== code)
     : [...state.teams, code];
+  if (!state.teams.length) state.view = "all";
   savePreferences();
   render();
 }
@@ -242,85 +148,56 @@ function clearTeams() {
   showToast("All teams cleared");
 }
 
-function isPrimeTime(game) {
-  if (!game.kickoff) return false;
-  const easternHour = Number(
-    new Intl.DateTimeFormat("en-US", {
-      timeZone: "America/New_York",
-      hour: "2-digit",
-      hourCycle: "h23",
-    }).format(new Date(game.kickoff)),
-  );
-  return easternHour >= 19;
-}
-
-function applyViewFilter(games) {
-  if (state.view === "team") {
-    if (!state.teams.length) return games;
-    return games.filter((game) => state.teams.includes(game.away) || state.teams.includes(game.home));
-  }
-  if (state.view === "primetime") return games.filter(isPrimeTime);
-  if (state.view === "international") return games.filter((game) => game.neutralSite);
-  return games;
-}
-
 function filteredGames() {
-  const games = schedule.filter(
-    (game) => state.allWeeks
-      ? state.includePreseason || game.seasonType === "regular"
-      : game.seasonType === state.phase && game.week === state.week,
+  return schedule.filter((game) =>
+    (state.includePreseason || game.seasonType !== "preseason") &&
+    (state.view === "all" || state.teams.includes(game.away) || state.teams.includes(game.home))
   );
-  return applyViewFilter(games);
 }
 
-function jumpToToday() {
-  const now = new Date();
-  const included = schedule.filter(
-    (game) => (state.includePreseason || game.seasonType === "regular")
-      && game.kickoff
-      && new Date(game.kickoff) >= now,
-  );
-  const game = applyViewFilter(included)[0];
-  if (!game) {
-    showToast("No upcoming games in this view");
-    return;
-  }
+function nextGame(games) {
+  const now = Date.now();
+  return games.find((game) => game.kickoff && Date.parse(game.kickoff) >= now);
+}
 
-  if (!state.allWeeks) {
-    state.phase = game.seasonType;
-    state.week = game.week;
-    savePreferences();
-    render();
+function jumpToToday(behavior = "instant") {
+  const games = filteredGames();
+  const game = nextGame(games) || games.find((game) => !game.kickoff) || games.at(-1);
+  if (!game) return;
+
+  const card = document.querySelector(`[data-game-id="${game.id}"]`);
+  if (!card) return;
+  document.querySelector(".is-today-target")?.classList.remove("is-today-target");
+  card.classList.add("is-today-target");
+  card.scrollIntoView({ behavior, block: "center" });
+  window.setTimeout(() => card.classList.remove("is-today-target"), 2400);
+}
+
+// Reuse formatters across the entire season, including when switching filters.
+const formats = new Map();
+function scheduleFormats() {
+  const timeZone = getTimeZone();
+  if (!formats.has(timeZone)) {
+    formats.set(timeZone, {
+      key: new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }),
+      day: new Intl.DateTimeFormat("en-US", { timeZone, weekday: "long" }),
+      date: new Intl.DateTimeFormat("en-US", { timeZone, month: "short", day: "numeric" }),
+      time: new Intl.DateTimeFormat("en-US", { timeZone, hour: "numeric", minute: "2-digit", timeZoneName: "short" }),
+    });
   }
-  requestAnimationFrame(() => {
-    document.querySelectorAll(".game-card.is-today-target").forEach((card) => card.classList.remove("is-today-target"));
-    const card = document.querySelector(`[data-game-id="${game.id}"]`);
-    card?.classList.add("is-today-target");
-    card?.scrollIntoView({ behavior: "smooth", block: "center" });
-    window.setTimeout(() => card?.classList.remove("is-today-target"), 2400);
-  });
+  return formats.get(timeZone);
 }
 
 function formatDateParts(kickoff) {
   if (!kickoff) return { key: "tbd", day: "Date & time", date: "To be announced" };
   const date = new Date(kickoff);
-  const timeZone = getTimeZone();
-  return {
-    key: new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format(date),
-    day: new Intl.DateTimeFormat("en-US", { timeZone, weekday: "long" }).format(date),
-    date: new Intl.DateTimeFormat("en-US", { timeZone, month: "short", day: "numeric" }).format(date),
-  };
+  const format = scheduleFormats();
+  return { key: format.key.format(date), day: format.day.format(date), date: format.date.format(date) };
 }
 
 function formatKickoff(kickoff) {
   if (!kickoff) return { time: "TBD", zone: "Schedule flex" };
-  const formatter = new Intl.DateTimeFormat("en-US", {
-    timeZone: getTimeZone(),
-    hour: "numeric",
-    minute: "2-digit",
-    timeZoneName: "short",
-  });
-  const parts = formatter.formatToParts(new Date(kickoff));
+  const parts = scheduleFormats().time.formatToParts(new Date(kickoff));
   const zone = parts.find((part) => part.type === "timeZoneName")?.value || "";
   const time = parts
     .filter((part) => !["timeZoneName", "literal"].includes(part.type) || part.value.trim() === ":")
@@ -342,6 +219,12 @@ function weekRange(games) {
 }
 
 function makeTeam(teamElement, code, side) {
+  if (code === "TBD") {
+    teamElement.disabled = true;
+    teamElement.querySelector(`.${side}-token`).remove();
+    teamElement.querySelector(`.${side}-name`).textContent = "TBD";
+    return;
+  }
   const team = TEAMS[code];
   const isFollowed = state.teams.includes(code);
   teamElement.dataset.team = code;
@@ -370,7 +253,7 @@ function buildGameCard(game) {
   makeTeam(card.querySelector(".home-team"), game.home, "home");
   card.querySelector(".network").textContent = game.broadcast;
   card.querySelector(".venue").textContent = [game.venue, game.location].filter(Boolean).join(" · ");
-  card.querySelector(".game-note").textContent = game.note || (game.neutralSite ? "International game" : "");
+  card.querySelector(".game-note").textContent = game.note || (game.neutralSite ? "Neutral site" : "");
 
   if (selected) {
     card.classList.add("is-followed");
@@ -381,9 +264,9 @@ function buildGameCard(game) {
   }
 
   const calendarButton = card.querySelector(".calendar-button");
-  if (!game.kickoff) {
+  if (!game.kickoff || !TEAMS[game.away] || !TEAMS[game.home]) {
     calendarButton.disabled = true;
-    calendarButton.title = "Calendar export will be available when kickoff is announced";
+    calendarButton.title = "Calendar export will be available when both teams and kickoff are known";
   } else {
     calendarButton.addEventListener("click", () => downloadCalendar(game));
   }
@@ -426,46 +309,37 @@ function appendDateGroups(games, parent) {
 }
 
 function renderSchedule() {
-  const includedGames = schedule.filter((game) => state.includePreseason || game.seasonType === "regular");
-  const phaseGames = includedGames.filter((game) => game.seasonType === state.phase);
-  const selectedWeekGames = phaseGames.filter((game) => game.week === state.week);
   const games = filteredGames();
-  elements.scheduleHeading.textContent = state.allWeeks
-    ? (state.includePreseason ? "Full 2026 schedule" : "Full season")
-    : selectedWeekGames[0]?.weekLabel || (state.phase === "preseason" ? "Preseason" : `Week ${state.week}`);
-  elements.weekRange.textContent = weekRange(state.allWeeks ? includedGames : selectedWeekGames);
+  elements.scheduleHeading.textContent = state.view === "team" ? "My teams" : "Full season";
+  elements.weekRange.textContent = weekRange(games);
   elements.gameCount.textContent = `${games.length} ${games.length === 1 ? "game" : "games"}`;
   elements.scheduleList.replaceChildren();
 
   if (!games.length) {
     const empty = document.createElement("div");
     empty.className = "empty-state";
-    empty.innerHTML = "<h3>Nothing on this channel.</h3><p>Try another week or switch back to all games.</p>";
+    empty.innerHTML = "<h3>Nothing on this channel.</h3><p>Switch back to all games.</p>";
     elements.scheduleList.append(empty);
     elements.scheduleList.setAttribute("aria-busy", "false");
     return;
   }
 
-  if (state.allWeeks) {
-    const weeks = new Map();
-    games.forEach((game) => {
-      const key = `${game.seasonType}-${game.week}`;
-      if (!weeks.has(key)) weeks.set(key, []);
-      weeks.get(key).push(game);
-    });
-    weeks.forEach((weekGames) => {
-      const section = document.createElement("section");
-      section.className = "all-week-group";
-      const heading = document.createElement("h3");
-      heading.className = "all-week-heading";
-      heading.textContent = weekGames[0].weekLabel;
-      section.append(heading);
-      appendDateGroups(weekGames, section);
-      elements.scheduleList.append(section);
-    });
-  } else {
-    appendDateGroups(games, elements.scheduleList);
-  }
+  const weeks = new Map();
+  games.forEach((game) => {
+    const key = `${game.seasonType}-${game.week}`;
+    if (!weeks.has(key)) weeks.set(key, []);
+    weeks.get(key).push(game);
+  });
+  weeks.forEach((weekGames) => {
+    const section = document.createElement("section");
+    section.className = "all-week-group";
+    const heading = document.createElement("h3");
+    heading.className = "all-week-heading";
+    heading.textContent = weekGames[0].weekLabel;
+    section.append(heading);
+    appendDateGroups(weekGames, section);
+    elements.scheduleList.append(section);
+  });
   elements.scheduleList.setAttribute("aria-busy", "false");
 }
 
@@ -477,9 +351,12 @@ function renderSpotlight() {
     return;
   }
 
-  const now = new Date();
-  const teamGames = schedule.filter((game) => state.teams.includes(game.away) || state.teams.includes(game.home));
-  const game = teamGames.find((candidate) => candidate.kickoff && new Date(candidate.kickoff) >= now) || teamGames[0];
+  const game = nextGame(schedule.filter((game) => state.teams.includes(game.away) || state.teams.includes(game.home)));
+  if (!game) {
+    elements.spotlight.removeAttribute("data-color");
+    elements.spotlightContent.textContent = "No upcoming kickoff announced.";
+    return;
+  }
   const focusCode = state.teams.includes(game.away) ? game.away : game.home;
   const team = TEAMS[focusCode];
   elements.spotlight.dataset.color = focusCode;
@@ -491,11 +368,11 @@ function renderSpotlight() {
   const opponent = TEAMS[opponentCode];
   const homeAway = game.home === focusCode ? "vs." : "at";
   const title = document.createElement("strong");
-  title.textContent = `${team.name} ${homeAway} ${opponent.name}`;
+  title.textContent = `${team.name} ${homeAway} ${opponent?.name ?? "TBD"}`;
   const detail = document.createElement("p");
-  const date = game.kickoff
-    ? new Intl.DateTimeFormat("en-US", { timeZone: getTimeZone(), weekday: "long", month: "long", day: "numeric" }).format(new Date(game.kickoff))
-    : "Date to be announced";
+  const date = new Intl.DateTimeFormat("en-US", {
+    timeZone: getTimeZone(), weekday: "long", month: "long", day: "numeric",
+  }).format(new Date(game.kickoff));
   detail.textContent = `${game.weekLabel} · ${date} · ${formatKickoff(game.kickoff).time}`;
   wrapper.append(title, detail);
   elements.spotlightContent.append(wrapper);
@@ -529,7 +406,6 @@ function renderFollowedTeams() {
 
 function renderControls() {
   renderFollowedTeams();
-  renderWeekNavigation();
   elements.teamPickerLabel.textContent = state.teams.length
     ? `${state.teams.length} ${state.teams.length === 1 ? "team" : "teams"} followed`
     : "Choose teams…";
@@ -546,18 +422,6 @@ function renderControls() {
   });
   elements.densityButton.setAttribute("aria-pressed", String(state.compact));
   document.body.classList.toggle("is-compact", state.compact);
-  const periods = schedulePeriods();
-  const currentIndex = periods.findIndex((period) => period.phase === state.phase && period.week === state.week);
-  elements.previousWeek.disabled = state.allWeeks || currentIndex <= 0;
-  elements.nextWeek.disabled = state.allWeeks || currentIndex === periods.length - 1;
-  document.querySelectorAll(".week-button").forEach((button) => {
-    const active = button.dataset.week === "all"
-      ? state.allWeeks
-      : !state.allWeeks && button.dataset.phase === state.phase && Number(button.dataset.week) === state.week;
-    button.classList.toggle("is-active", active);
-    if (active) button.setAttribute("aria-current", "page");
-    else button.removeAttribute("aria-current");
-  });
 }
 
 function render() {
@@ -615,11 +479,9 @@ function showToast(message) {
 async function shareView() {
   const url = new URL(window.location.href);
   url.search = "";
+  url.hash = "";
   if (state.teams.length) url.searchParams.set("teams", state.teams.join(","));
   if (state.includePreseason) url.searchParams.set("preseason", "1");
-  if (!state.allWeeks && state.phase !== "regular") url.searchParams.set("phase", state.phase);
-  if (state.allWeeks) url.searchParams.set("weeks", "all");
-  else url.searchParams.set("week", String(state.week));
   if (state.view !== "all") url.searchParams.set("view", state.view);
   if (state.timezone !== "local") url.searchParams.set("tz", state.timezone);
   if (state.compact) url.searchParams.set("compact", "1");
@@ -659,21 +521,28 @@ function bindEvents() {
     render();
   });
   elements.viewButtons.forEach((button) => {
-    button.addEventListener("click", () => {
+    button.addEventListener("click", (event) => {
       if (button.dataset.view === "team" && !state.teams.length) {
         showToast("Choose one or more teams first");
-        elements.teamPickerButton.focus();
+        event.stopPropagation();
+        window.scrollTo({ top: 0, behavior: "instant" });
+        elements.teamPickerButton.focus({ preventScroll: true });
+        if (elements.teamPickerPanel.hidden) elements.teamPickerButton.click();
         return;
       }
+      if (state.view === button.dataset.view) return;
       state.view = button.dataset.view;
       savePreferences();
       render();
+      jumpToToday();
     });
   });
   elements.preseasonToggle.addEventListener("change", (event) => setIncludePreseason(event.target.checked));
-  elements.todayButton.addEventListener("click", jumpToToday);
-  elements.previousWeek.addEventListener("click", () => moveWeek(-1));
-  elements.nextWeek.addEventListener("click", () => moveWeek(1));
+  elements.todayButton.addEventListener("click", () => jumpToToday("auto"));
+  document.querySelector(".back-top").addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+    elements.teamPickerButton.focus({ preventScroll: true });
+  });
   elements.densityButton.addEventListener("click", () => {
     state.compact = !state.compact;
     savePreferences();
@@ -687,25 +556,13 @@ async function init() {
   loadPreferences();
   bindEvents();
   try {
-    const response = await fetch("data/schedule.json?v=20261118-2");
+    const response = await fetch("data/schedule.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`Schedule request failed: ${response.status}`);
     const payload = await response.json();
     schedule = payload.games;
-    const query = new URLSearchParams(window.location.search);
-    const hasPositionQuery = query.has("week") || query.has("phase");
-    const hasStoredPosition = (() => {
-      try {
-        const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-        return Object.hasOwn(stored, "week") && Object.hasOwn(stored, "phase");
-      }
-      catch { return false; }
-    })();
-    if (!hasPositionQuery && !hasStoredPosition) {
-      const position = getCurrentSchedulePosition();
-      state.phase = position.phase;
-      state.week = position.week;
-    }
     render();
+    await document.fonts.ready;
+    jumpToToday();
   } catch (error) {
     console.error(error);
     elements.scheduleList.innerHTML = '<div class="error-card">The schedule could not load. Serve this folder with a local web server and try again.</div>';

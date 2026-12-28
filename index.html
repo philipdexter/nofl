@@ -5,15 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="The complete 2026 pro football preseason and regular-season schedule, built to never spoil a score."
+      content="The complete 2026 pro football schedule, kickoff times and recap links."
     />
     <meta name="theme-color" content="#102236" />
-    <title>NOFL — Football, minus the spoilers</title>
+    <title>NOFL — 2026 NFL schedule</title>
     <link rel="icon" href="assets/favicon.png?v=20260815-2" type="image/png" />
     <link rel="apple-touch-icon" href="assets/favicon.png?v=20260815-2" />
-    <link rel="stylesheet" href="assets/styles.css?v=20261118-2" />
-    <script src="assets/app.js?v=20261118-2" defer></script>
+    <link rel="stylesheet" href="assets/styles.css?v=20261228-1" />
+    <script src="assets/app.js?v=20261228-1" defer></script>
     <script>
+      history.scrollRestoration = "manual";
       window.setTimeout(() => {
         const list = document.querySelector("#schedule-list");
         if (list?.getAttribute("aria-busy") === "true") {
@@ -31,30 +32,25 @@
         <span class="brand-mark" aria-hidden="true">NØ</span>
         <span class="brand-name">NOFL</span>
       </a>
-      <div class="spoiler-seal">
-        <span class="seal-dot" aria-hidden="true"></span>
-        Spoiler shield active
-      </div>
     </header>
 
     <main>
-      <section class="hero" aria-labelledby="page-title">
-        <div class="hero-copy">
-          <p class="eyebrow">2026 season · 321 games</p>
-          <h1 id="page-title">Football.<br /><em>No final scores.</em></h1>
-          <p class="hero-intro">
-            Plan the season, find your team, and come back whenever you like.
-            Nothing here will tell you how a game ended.
-          </p>
+      <nav class="schedule-nav" aria-label="Schedule navigation">
+        <div class="segmented" role="group" aria-label="Schedule view">
+          <button class="segment is-active" type="button" data-view="all" aria-pressed="true">All games</button>
+          <button class="segment" type="button" data-view="team" aria-pressed="false">My teams</button>
         </div>
+        <button class="today-button" id="today-button" type="button"><span aria-hidden="true">●</span> Today</button>
+        <button class="back-top" type="button" aria-label="Back to team settings" title="Team settings">↑</button>
+      </nav>
 
-        <aside class="team-spotlight" id="team-spotlight" aria-live="polite">
-          <p class="spotlight-kicker">Your next game</p>
-          <div id="spotlight-content">
-            <p class="spotlight-empty">Choose a team to make this schedule yours.</p>
-          </div>
-        </aside>
-      </section>
+      <h1 class="sr-only">2026 NFL schedule</h1>
+      <aside class="team-spotlight" id="team-spotlight" aria-live="polite">
+        <p class="spotlight-kicker">Your next game</p>
+        <div id="spotlight-content">
+          <p class="spotlight-empty">Choose a team to make this schedule yours.</p>
+        </div>
+      </aside>
 
       <section class="control-deck" aria-label="Schedule controls">
         <div class="control-group team-control">
@@ -76,16 +72,6 @@
             </div>
           </div>
           <div class="followed-teams" id="followed-teams" aria-live="polite"></div>
-        </div>
-
-        <div class="control-group view-control">
-          <span class="control-label">View</span>
-          <div class="segmented" role="group" aria-label="Schedule view">
-            <button class="segment is-active" type="button" data-view="all" aria-pressed="true">All games</button>
-            <button class="segment" type="button" data-view="team" aria-pressed="false">My team</button>
-            <button class="segment" type="button" data-view="primetime" aria-pressed="false">Prime time</button>
-            <button class="segment" type="button" data-view="international" aria-pressed="false">International</button>
-          </div>
         </div>
 
         <div class="control-group timezone-control">
@@ -115,21 +101,13 @@
           <span>Include preseason</span>
           <small>49 games</small>
         </label>
-        <p>Regular season · 272 games</p>
       </div>
-
-      <nav class="week-nav" aria-label="Schedule weeks">
-        <button class="today-button" id="today-button" type="button"><span aria-hidden="true">●</span> Today</button>
-        <button class="week-arrow" id="previous-week" type="button" aria-label="Previous week">←</button>
-        <div class="week-track" id="week-track"></div>
-        <button class="week-arrow" id="next-week" type="button" aria-label="Next week">→</button>
-      </nav>
 
       <section class="schedule-shell" id="schedule" tabindex="-1" aria-labelledby="schedule-heading">
         <header class="schedule-header">
           <div>
             <p class="eyebrow" id="week-range">Loading schedule…</p>
-            <h2 id="schedule-heading">Week 1</h2>
+            <h2 id="schedule-heading">Full season</h2>
           </div>
           <p class="game-count" id="game-count" aria-live="polite"></p>
         </header>
@@ -137,18 +115,6 @@
         <div class="schedule-list" id="schedule-list" aria-live="polite" aria-busy="true">
           <div class="loading-card">Opening the playbook…</div>
         </div>
-      </section>
-
-      <section class="promise" aria-label="Spoiler-free promise">
-        <div class="promise-mark" aria-hidden="true">0–0</div>
-        <div>
-          <p class="eyebrow">The zero-spoiler promise</p>
-          <h2>We don’t know who won.<br />And we don’t want to.</h2>
-        </div>
-        <p>
-          The schedule contains no scores, results, records, live states, or winner
-          data. Recaps open directly on the NFL’s YouTube channel.
-        </p>
       </section>
     </main>
 

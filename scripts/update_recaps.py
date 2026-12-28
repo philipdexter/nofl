@@ -76,6 +76,8 @@ def search_query(game: dict, season: int) -> str:
     home = TEAM_NAMES[game["home"]]
     if game["seasonType"] == "preseason":
         period = "Hall of Fame Game" if game["week"] == 1 else f"Preseason Week {game['week'] - 1}"
+    elif game["seasonType"] == "postseason":
+        period = game["weekLabel"]
     else:
         period = f"NFL Season Week {game['week']}"
     return f"{away} {home} Game Highlights {season} {period}"
@@ -103,7 +105,18 @@ def is_matching_recap(entry: dict, game: dict, season: int) -> bool:
     title = entry.get("title", "")
     folded = title.casefold()
     upload_date = entry.get("upload_date", "")
-    if "preview" in folded or (str(season) not in title and not upload_date.startswith(str(season))):
+    if "preview" in folded:
+        return False
+    if game["seasonType"] == "postseason":
+        # Playoffs occur in the next calendar year. Check the actual upload
+        # date to avoid accepting an older playoff meeting of the same teams.
+        try:
+            uploaded = datetime.strptime(upload_date, "%Y%m%d").date()
+        except (ValueError, TypeError):
+            return False
+        if not 0 <= (uploaded - parse_time(game["kickoff"]).date()).days <= 7:
+            return False
+    elif str(season) not in title and not upload_date.startswith(str(season)):
         return False
 
     title_words = normalized_words(title)
@@ -111,6 +124,10 @@ def is_matching_recap(entry: dict, game: dict, season: int) -> bool:
         nickname = TEAM_NAMES[code].split()[-1].casefold()
         if nickname not in title_words:
             return False
+
+    if game["seasonType"] == "postseason":
+        rounds = {1: r"wild\s*card", 2: "divisional", 3: "championship", 4: r"super\s*bowl"}
+        return bool(re.search(rounds[game["week"]], folded)) and ("highlight" in folded or "recap" in folded)
 
     if game["seasonType"] == "regular":
         if not re.search(rf"\bweek\s+{game['week']}\b", folded):
@@ -195,6 +212,8 @@ def main() -> None:
     selected_teams = set(args.team)
     eligible = []
     for game in bundle["games"]:
+        if "TBD" in (game["home"], game["away"]):
+            continue
         if selected_ids and game["id"] not in selected_ids:
             continue
         if selected_teams and not selected_teams.intersection((game["away"], game["home"])):

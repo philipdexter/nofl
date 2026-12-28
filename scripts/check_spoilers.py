@@ -4,6 +4,10 @@
 import json
 import pathlib
 import sys
+from collections import Counter
+
+from update_recaps import TEAM_NAMES
+from update_schedule import PLAYOFF_ROUNDS
 
 
 SCHEDULE = pathlib.Path(__file__).resolve().parents[1] / "data" / "schedule.json"
@@ -47,9 +51,22 @@ for game in games:
         assert game.get("kickoff"), "A recap must belong to a scheduled game"
 regular = [game for game in games if game.get("seasonType") == "regular"]
 preseason = [game for game in games if game.get("seasonType") == "preseason"]
-assert payload.get("gameCount") == len(games) == 321, "Expected all 321 scheduled games"
+postseason = [game for game in games if game.get("seasonType") == "postseason"]
+assert payload.get("gameCount") == len(games) == 321 + len(postseason), "Unexpected game count"
+assert len({game["id"] for game in games}) == len(games), "Duplicate game ID"
+for game in games:
+    for side in ("away", "home"):
+        team = game[side]
+        if team == "TBD" and game["seasonType"] == "postseason":
+            assert not game.get("recapUrl"), "Unexpected recap for an unannounced matchup"
+        else:
+            assert team in TEAM_NAMES, f"Unknown team: {team}"
+round_counts = Counter(game["week"] for game in postseason)
+assert round_counts <= Counter({1: 6, 2: 4, 3: 2, 4: 1}), "Unexpected playoff schedule"
+for game in postseason:
+    assert game["weekLabel"] == PLAYOFF_ROUNDS[game["week"]], "Unexpected playoff round"
 assert len(regular) == 272, "Expected all 272 regular-season games"
 assert len(preseason) == 49, "Expected all 49 preseason games"
 assert {game["week"] for game in regular} == set(range(1, 19)), "Expected regular weeks 1–18"
 assert {game["week"] for game in preseason} == set(range(1, 5)), "Expected all preseason weeks"
-print("Spoiler check passed: 321 games, 22 schedule weeks, 0 result-bearing fields")
+print(f"Spoiler check passed: {len(games)} games, {len(postseason)} postseason, 0 result-bearing fields")

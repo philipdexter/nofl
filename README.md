@@ -1,18 +1,17 @@
 # NOFL
 
-A polished, spoiler-free view of the 2026 NFL preseason and regular-season schedule. It shows
+A polished, spoiler-free view of the 2026 NFL schedule. It shows
 matchups, kickoff times, broadcasts, venues, and official NFL YouTube recaps—but
 never scores, winners, records, or live states.
 
 ## Features
 
 - All 49 preseason and 272 regular-season games
-- Single-week navigation or an all-weeks season view
-- “Today” navigation to the next kickoff matching the active filters
+- One continuous schedule with sticky week headings and All games / My teams controls
+- Jump to the next matching kickoff on load or with Today
 - Follow multiple teams and highlight or isolate all of their games
 - Visual 32-team picker with locally bundled team marks and a clear-all action
-- Optional preseason checkbox that adds HOF and PW1–PW3 to the week strip
-- Prime-time and international-game filters
+- Optional preseason games and support for postseason rounds
 - Automatic local-time conversion with an Eastern-time option
 - Shareable filtered URLs and `.ics` calendar downloads
 - Official NFL YouTube recap links for completed games
@@ -36,6 +35,12 @@ choose **GitHub Actions** as the publishing source. The workflow publishes
 the static site on every push to `main` and after each scheduled recap update.
 
 ## Update the schedule
+
+In GitHub Actions, choose **Update NOFL schedule** → **Run workflow** on
+`main`. This manual-only workflow refreshes kickoff times, broadcasts and
+playoff matchups from ESPN, preserves recap links by game ID, validates the
+schedule and publishes the site. Run it again as matchups are announced.
+Unconfirmed playoff teams appear as TBD. The daily recap job runs separately.
 
 The updater uses Python's standard library and strips the source response down
 to an allowlist of spoiler-safe fields:
