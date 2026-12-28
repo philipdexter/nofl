@@ -11,8 +11,8 @@
     <title>NOFL — 2026 NFL schedule</title>
     <link rel="icon" href="assets/favicon.png?v=20260815-2" type="image/png" />
     <link rel="apple-touch-icon" href="assets/favicon.png?v=20260815-2" />
-    <link rel="stylesheet" href="assets/styles.css?v=20261228-1" />
-    <script src="assets/app.js?v=20261228-1" defer></script>
+    <link rel="stylesheet" href="assets/styles.css?v=20261228-2" />
+    <script src="assets/app.js?v=20261228-2" defer></script>
     <script>
       history.scrollRestoration = "manual";
       window.setTimeout(() => {
@@ -40,6 +40,7 @@
           <button class="segment is-active" type="button" data-view="all" aria-pressed="true">All games</button>
           <button class="segment" type="button" data-view="team" aria-pressed="false">My teams</button>
         </div>
+        <button id="open-bracket" type="button" aria-haspopup="dialog" aria-controls="bracket">Bracket</button>
         <button class="today-button" id="today-button" type="button"><span aria-hidden="true">●</span> Today</button>
         <button class="back-top" type="button" aria-label="Back to team settings" title="Team settings">↑</button>
       </nav>
@@ -117,6 +118,23 @@
         </div>
       </section>
     </main>
+
+    <dialog id="bracket" aria-labelledby="bracket-title">
+      <header>
+        <h2 id="bracket-title">Playoff bracket</h2>
+        <form method="dialog"><button aria-label="Close bracket" autofocus>×</button></form>
+      </header>
+      <p>Each No. 1 seed gets a bye, then hosts the lowest remaining seed in its conference.</p>
+      <div class="bracket-grid">
+        <div class="conference" data-conference="AFC" aria-label="AFC" role="group"></div>
+        <div class="conference" data-conference="NFC" aria-label="NFC" role="group"></div>
+        <section class="super-bowl">
+          <h3>Super Bowl</h3>
+          <div class="finalists"></div>
+          <p class="final-date"></p>
+        </section>
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <p>NOFL is an unofficial, fan-made schedule. Team names and marks belong to their respective owners.</p>

@@ -8,6 +8,7 @@ never scores, winners, records, or live states.
 
 - All 49 preseason and 272 regular-season games
 - One continuous schedule with sticky week headings and All games / My teams controls
+- Optional playoff bracket with AFC and NFC rounds and Super Bowl kickoff
 - Jump to the next matching kickoff on load or with Today
 - Follow multiple teams and highlight or isolate all of their games
 - Visual 32-team picker with locally bundled team marks and a clear-all action

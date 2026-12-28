@@ -494,7 +494,73 @@ async function shareView() {
   }
 }
 
+const AFC = new Set("BAL BUF CIN CLE DEN HOU IND JAX KC LAC LV MIA NE NYJ PIT TEN".split(" "));
+
+function conference(code) {
+  if (!TEAMS[code]) return null;
+  return AFC.has(code) ? "AFC" : "NFC";
+}
+
+function bracketMatch(teams) {
+  const match = document.createElement("div");
+  match.className = "bracket-match";
+  for (const code of teams) {
+    const row = document.createElement("div");
+    if (TEAMS[code]) {
+      const logo = document.createElement("img");
+      logo.src = logoPath(code);
+      logo.alt = "";
+      row.append(logo);
+      row.title = TEAMS[code].name;
+      row.classList.toggle("favorite", state.teams.includes(code));
+    }
+    row.append(code);
+    match.append(row);
+  }
+  return match;
+}
+
+function openBracket() {
+  const dialog = document.querySelector("#bracket");
+  const playoffs = schedule.filter((game) => game.seasonType === "postseason");
+  for (const lane of dialog.querySelectorAll("[data-conference]")) {
+    const name = lane.dataset.conference;
+    const games = playoffs.filter((game) => (conference(game.home) || conference(game.away)) === name);
+    lane.replaceChildren();
+    for (const [week, label, count] of [[1, "Wild Card", 3], [2, "Divisional", 2], [3, name + " title", 1]]) {
+      const round = document.createElement("section");
+      const heading = document.createElement("h3");
+      heading.textContent = label;
+      round.append(heading);
+      const matches = games.filter((game) => game.week === week);
+      for (let i = 0; i < count; i++) {
+        const game = matches[i];
+        let teams = ["TBD", "TBD"];
+        if (game) teams = [game.home, game.away];
+        // Unassigned ESPN slots have no conference or seed. Show the format
+        // only until actual pairings arrive, never infer a seed from list order.
+        else if (!matches.length && week === 1) teams = [`Seed ${2 + i}`, `Seed ${7 - i}`];
+        else if (!matches.length && week === 2 && i === 0) teams = ["Seed 1", "TBD"];
+        round.append(bracketMatch(teams));
+      }
+      lane.append(round);
+    }
+  }
+
+  const final = playoffs.find((game) => game.week === 4);
+  const finalists = final ? [final.home, final.away] : [];
+  const slots = ["AFC", "NFC"].map((name) => finalists.find((code) => conference(code) === name) || name);
+  dialog.querySelector(".finalists").replaceChildren(bracketMatch(slots));
+  dialog.querySelector(".final-date").textContent = final?.kickoff
+    ? new Intl.DateTimeFormat("en-US", { timeZone: getTimeZone(), dateStyle: "medium", timeStyle: "short" })
+        .format(new Date(final.kickoff))
+    : "Kickoff TBD";
+  dialog.showModal();
+  dialog.scrollTop = 0;
+}
+
 function bindEvents() {
+  document.querySelector("#open-bracket").addEventListener("click", openBracket);
   elements.teamPickerButton.addEventListener("click", () => {
     const open = elements.teamPickerPanel.hidden;
     elements.teamPickerPanel.hidden = !open;

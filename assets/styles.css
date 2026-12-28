@@ -1222,3 +1222,232 @@ body.is-compact .venue {
     transition-duration: 0.01ms !important;
   }
 }
+
+#open-bracket {
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+#open-bracket:hover, .back-top:hover {
+  border-color: var(--ink);
+}
+
+#bracket {
+  width: min(94vw, 890px);
+  max-width: 100%;
+  max-height: 94dvh;
+  padding: 0 24px 24px;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+
+#bracket::backdrop {
+  background: rgba(16, 34, 54, 0.7);
+}
+
+#bracket header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--paper);
+  padding: 12px 0;
+}
+
+#bracket h2 {
+  margin: 0;
+  letter-spacing: -0.05em;
+}
+
+#bracket header button {
+  width: 42px;
+  height: 42px;
+  background: var(--ink);
+  border: 0;
+  border-radius: 50%;
+  font-size: 24px;
+  color: white;
+}
+
+#bracket > p {
+  margin: 0 0 15px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.bracket-grid {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.conference {
+  --accent: #aa3026;
+  --gap: clamp(14px, 3vw, 32px);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: var(--gap);
+}
+
+.conference[data-conference="NFC"] {
+  --accent: #15598a;
+}
+
+.conference section {
+  position: relative;
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 6px;
+  text-align: center;
+}
+
+.conference h3 {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  color: var(--accent);
+  font-size: 13px;
+  margin: 0;
+}
+
+.bracket-match {
+  position: relative;
+  border-radius: 10px;
+  padding: 0 7px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.bracket-match > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 28px;
+}
+
+.bracket-match > div + div {
+  border-top: 1px solid var(--line);
+}
+
+.bracket-match img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.bracket-match .favorite {
+  background: var(--lime);
+}
+
+/* Reseeding breaks the fixed paths between Wild Card and Divisional. */
+.conference section:first-child::after {
+  content: "";
+  position: absolute;
+  right: calc(var(--gap) / -2);
+  inset-block: 24px 0;
+  border-right: 1px dashed var(--line);
+}
+
+.conference section:nth-child(2)::after {
+  content: "";
+  position: absolute;
+  right: calc(var(--gap) / -2);
+  top: calc(25% + 18px);
+  bottom: calc(25% - 6px);
+  width: calc(var(--gap) / 2);
+  border: 2px solid var(--accent);
+  border-left: none;
+  border-radius: 0 5px 5px 0;
+}
+
+.conference section:last-child .bracket-match::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  width: calc(var(--gap) / 2 + 1px);
+  border-top: 2px solid var(--accent);
+}
+
+.super-bowl {
+  grid-area: 1 / 2 / 3 / 3;
+  text-align: center;
+  background: var(--ink);
+  color: var(--lime);
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.super-bowl h3 {
+  margin: 0 0 10px;
+}
+
+.final-date {
+  color: white;
+  font-size: 12px;
+  margin: 10px 0 0;
+}
+
+@media (max-width: 700px) {
+  #bracket {
+    padding: 0 12px 12px;
+  }
+
+  .bracket-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .super-bowl {
+    grid-area: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 12px;
+  }
+
+  .super-bowl h3, .final-date {
+    margin: 0;
+  }
+
+  .finalists {
+    grid-area: 1 / 2 / 3 / 3;
+  }
+
+  .bracket-match > div {
+    min-height: 24px;
+  }
+}
+
+@media (max-width: 400px) {
+  .today-button span {
+    display: none;
+  }
+
+  #open-bracket, .today-button, .segment {
+    padding-inline: 6px;
+    font-size: 11px;
+  }
+
+  .back-top {
+    width: 36px;
+    height: 36px;
+  }
+}
