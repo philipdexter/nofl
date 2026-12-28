@@ -71,9 +71,9 @@ Monday morning. Use `--dry-run` to search without changing the schedule,
 `--team` (repeatable) to limit the teams, or `--refresh` to re-check existing
 links.
 
-### Nightly recap updates
+### Daily recap updates
 
-The GitHub Actions workflow runs daily at 06:17 UTC. It installs `yt-dlp` and
+The GitHub Actions workflow runs daily at 08:00 Helsinki time. It installs `yt-dlp` and
 Deno, searches for new Buffalo Bills, New England Patriots and New York Giants
 recaps, checks the schedule for spoilers, commits new links and deploys the site.
 You can also run **Update recaps and publish NOFL** manually from the Actions tab.
