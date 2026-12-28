@@ -4271,7 +4271,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=YRPa8wMpGJ8"
     },
     {
       "id": "401873152",
@@ -4874,5 +4875,5 @@
       "note": "Flex Game: 1/9 or 1/10"
     }
   ],
-  "recapsUpdatedAt": "2026-12-26T10:52:35+00:00"
+  "recapsUpdatedAt": "2026-12-28T08:20:54+00:00"
 }
