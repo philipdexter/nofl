@@ -49,13 +49,13 @@ jobs:
 
       - name: Verify YouTube search
         if: github.event_name == 'workflow_dispatch' && inputs.verify_youtube
-        run: python scripts/update_recaps.py --team BUF --refresh --dry-run --limit 1
+        run: python scripts/update_recaps.py --refresh --dry-run --limit 1
 
       - name: Update recap links
         if: github.event_name != 'push'
         run: |
           status=0
-          python scripts/update_recaps.py --team BUF --team NE --team NYG || status=$?
+          python scripts/update_recaps.py || status=$?
           if [ "$status" -eq 2 ]; then
             echo '::warning::Some recaps could not be verified and will be retried on the next run.'
           elif [ "$status" -ne 0 ]; then

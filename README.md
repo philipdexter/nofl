@@ -74,8 +74,8 @@ links.
 ### Daily recap updates
 
 The GitHub Actions workflow runs daily at 08:00 Helsinki time. It installs `yt-dlp` and
-Deno, searches for new Buffalo Bills, New England Patriots and New York Giants
-recaps, checks the schedule for spoilers, commits new links and deploys the site.
+Deno, searches for missing official NFL recap links for all teams,
+checks the schedule for spoilers, commits new links and deploys the site.
 You can also run **Update recaps and publish NOFL** manually from the Actions tab.
 The optional YouTube verification input performs a dry-run search for an existing
 recap to check that the search tool works on the hosted runner.
