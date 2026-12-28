@@ -21,7 +21,8 @@
       "venue": "Tom Benson Hall of Fame Stadium",
       "location": "Canton, OH",
       "neutralSite": true,
-      "note": "Hall of Fame Game"
+      "note": "Hall of Fame Game",
+      "recapUrl": "https://www.youtube.com/watch?v=DM2cJZlleFE"
     },
     {
       "id": "401873272",
@@ -36,7 +37,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=4F0M1HReG6g"
     },
     {
       "id": "401873275",
@@ -51,7 +53,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=TAM_TIYbYGU"
     },
     {
       "id": "401873273",
@@ -97,7 +100,8 @@
       "venue": "Allegiant Stadium",
       "location": "Las Vegas, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=cLfZgxz-Aio"
     },
     {
       "id": "401874392",
@@ -112,7 +116,8 @@
       "venue": "Levi's Stadium",
       "location": "Santa Clara, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=QAjFDzWNm9E"
     },
     {
       "id": "401873278",
@@ -127,7 +132,8 @@
       "venue": "Mercedes-Benz Stadium",
       "location": "Atlanta, GA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=vFs6a2CqHTk"
     },
     {
       "id": "401873276",
@@ -142,7 +148,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=ofm_sT62f-c"
     },
     {
       "id": "401873277",
@@ -157,7 +164,8 @@
       "venue": "Northwest Stadium",
       "location": "Landover, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=b6kc4rR5H8c"
     },
     {
       "id": "401873282",
@@ -188,7 +196,8 @@
       "venue": "Soldier Field",
       "location": "Chicago, IL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=BGa1hE_2rwg"
     },
     {
       "id": "401873280",
@@ -219,7 +228,8 @@
       "venue": "GEHA Field at Arrowhead Stadium",
       "location": "Kansas City, MO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=_TtInH48nDY"
     },
     {
       "id": "401873281",
@@ -234,7 +244,8 @@
       "venue": "Caesars Superdome",
       "location": "New Orleans, LA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=pzS8jXtQg30"
     },
     {
       "id": "401873284",
@@ -249,7 +260,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Qrua6OcCm4c"
     },
     {
       "id": "401873279",
@@ -264,7 +276,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=NUvZpCNjH38"
     },
     {
       "id": "401873286",
@@ -279,7 +292,8 @@
       "venue": "NRG Stadium",
       "location": "Houston, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=8wd5sEqGYpI"
     },
     {
       "id": "401873285",
@@ -294,7 +308,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=DHlHW9N7lbg"
     },
     {
       "id": "401873288",
@@ -309,7 +324,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=KbTJq1tGFWI"
     },
     {
       "id": "401873287",
@@ -324,7 +340,8 @@
       "venue": "EverBank Stadium",
       "location": "Jacksonville, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=qlm7Cn1Vfk0"
     },
     {
       "id": "401873613",
@@ -339,7 +356,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=x8VUx_fual0"
     },
     {
       "id": "401873601",
@@ -354,7 +372,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=o34kRxVTH48"
     },
     {
       "id": "401873294",
@@ -385,7 +404,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=WjPXwDZeS44"
     },
     {
       "id": "401873291",
@@ -400,7 +420,8 @@
       "venue": "U.S. Bank Stadium",
       "location": "Minneapolis, MN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=75RJk_LK4tE"
     },
     {
       "id": "401873290",
@@ -415,7 +436,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=RYVEBqW7HK4"
     },
     {
       "id": "401873292",
@@ -446,7 +468,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=J_NNOm_Ljh8"
     },
     {
       "id": "401873293",
@@ -477,7 +500,8 @@
       "venue": "Raymond James Stadium",
       "location": "Tampa, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=yiX-40LsJMc"
     },
     {
       "id": "401874101",
@@ -492,7 +516,8 @@
       "venue": "State Farm Stadium",
       "location": "Glendale, AZ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=EE3Vxr7y_ho"
     },
     {
       "id": "401873297",
@@ -507,7 +532,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=wLb5_rcnSe0"
     },
     {
       "id": "401873298",
@@ -554,7 +580,8 @@
       "venue": "Allegiant Stadium",
       "location": "Las Vegas, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=iR5hbAlVc7k"
     },
     {
       "id": "401873300",
@@ -569,7 +596,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=pHfqinG-z8A"
     },
     {
       "id": "401873302",
@@ -584,7 +612,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=_JfNRMSc6Ak"
     },
     {
       "id": "401873307",
@@ -614,7 +643,8 @@
       "venue": "Hard Rock Stadium",
       "location": "Miami Gardens, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=DQvyyEncZso"
     },
     {
       "id": "401873306",
@@ -629,7 +659,8 @@
       "venue": "EverBank Stadium",
       "location": "Jacksonville, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=cuXmxIBq8rI"
     },
     {
       "id": "401873303",
@@ -660,7 +691,8 @@
       "venue": "AT&T Stadium",
       "location": "Arlington, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=JFRetgTYii8"
     },
     {
       "id": "401874102",
@@ -675,7 +707,8 @@
       "venue": "Lambeau Field",
       "location": "Green Bay, WI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=KcWgmj42y18"
     },
     {
       "id": "401873305",
@@ -690,7 +723,8 @@
       "venue": "GEHA Field at Arrowhead Stadium",
       "location": "Kansas City, MO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=_bGJwbgwdD8"
     },
     {
       "id": "401873301",
@@ -705,7 +739,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=GydmfzHGnt0"
     },
     {
       "id": "401873614",
@@ -720,7 +755,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=78bMrEt1qg8"
     },
     {
       "id": "401873308",
@@ -735,7 +771,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=zPOLpNquCCU"
     },
     {
       "id": "401874394",
@@ -750,7 +787,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=tqqbRB2uu2g"
     },
     {
       "id": "401872656",
@@ -781,7 +819,8 @@
       "venue": "Melbourne Cricket Ground",
       "location": "Melbourne, VIC",
       "neutralSite": true,
-      "note": "NFL Melbourne Game"
+      "note": "NFL Melbourne Game",
+      "recapUrl": "https://www.youtube.com/watch?v=C9sL5j_iUiE"
     },
     {
       "id": "401872661",
@@ -796,7 +835,8 @@
       "venue": "Bank of America Stadium",
       "location": "Charlotte, NC",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=gXmzn5ZBsHU"
     },
     {
       "id": "401872925",
@@ -811,7 +851,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=6Jc-OI39Qng"
     },
     {
       "id": "401872923",
@@ -826,7 +867,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=KC4OW2m3hjs"
     },
     {
       "id": "401872660",
@@ -857,7 +899,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=iyDolDtuiT0"
     },
     {
       "id": "401872922",
@@ -872,7 +915,8 @@
       "venue": "EverBank Stadium",
       "location": "Jacksonville, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=T5D7UViL1L0"
     },
     {
       "id": "401872658",
@@ -887,7 +931,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=TQcletbGnAk"
     },
     {
       "id": "401872924",
@@ -902,7 +947,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=vt9DKUJ_Q-Y"
     },
     {
       "id": "401872926",
@@ -917,7 +963,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=UKqM7fT42uk"
     },
     {
       "id": "401872928",
@@ -932,7 +979,8 @@
       "venue": "Allegiant Stadium",
       "location": "Paradise, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=bi4dvOh4tPA"
     },
     {
       "id": "401872927",
@@ -947,7 +995,8 @@
       "venue": "U.S. Bank Stadium",
       "location": "Minneapolis, MN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=d6wKdU-5kME"
     },
     {
       "id": "401872929",
@@ -962,7 +1011,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=UYunnfDMXGc"
     },
     {
       "id": "401872930",
@@ -993,7 +1043,8 @@
       "venue": "GEHA Field at Arrowhead Stadium",
       "location": "Kansas City, MO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=RYh8_uw45Fw"
     },
     {
       "id": "401872932",
@@ -1039,7 +1090,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=ZhFUgsuEgV4"
     },
     {
       "id": "401872937",
@@ -1054,7 +1106,8 @@
       "venue": "Soldier Field",
       "location": "Chicago, IL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=hwqFHBP3_VM"
     },
     {
       "id": "401872934",
@@ -1069,7 +1122,8 @@
       "venue": "NRG Stadium",
       "location": "Houston, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Bi13ofXC0xY"
     },
     {
       "id": "401872946",
@@ -1100,7 +1154,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Z7OIS7hXV7E"
     },
     {
       "id": "401872935",
@@ -1130,7 +1185,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=qQFyOm6nFaE"
     },
     {
       "id": "401872940",
@@ -1145,7 +1201,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=bGoj6Mktog0"
     },
     {
       "id": "401872941",
@@ -1160,7 +1217,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=cyk5Vci3k-c"
     },
     {
       "id": "401872943",
@@ -1175,7 +1233,8 @@
       "venue": "State Farm Stadium",
       "location": "Glendale, AZ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=_k-w90zF8t4"
     },
     {
       "id": "401872944",
@@ -1190,7 +1249,8 @@
       "venue": "AT&T Stadium",
       "location": "Arlington, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=s6KiKu6PZgk"
     },
     {
       "id": "401872942",
@@ -1205,7 +1265,8 @@
       "venue": "Levi's Stadium",
       "location": "Santa Clara, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=pV8FmQa0a5w"
     },
     {
       "id": "401872945",
@@ -1220,7 +1281,8 @@
       "venue": "GEHA Field at Arrowhead Stadium",
       "location": "Kansas City, MO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=baPzspvJv5Q"
     },
     {
       "id": "401872947",
@@ -1251,7 +1313,8 @@
       "venue": "Lambeau Field",
       "location": "Green Bay, WI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=sbXZBAUOkDw"
     },
     {
       "id": "401872953",
@@ -1282,7 +1345,8 @@
       "venue": "Huntington Bank Field",
       "location": "Cleveland, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=EyGW6pqjIgs"
     },
     {
       "id": "401872954",
@@ -1297,7 +1361,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=xsJzYyK4mGE"
     },
     {
       "id": "401872951",
@@ -1312,7 +1377,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=LwBJf78vzjY"
     },
     {
       "id": "401872957",
@@ -1343,7 +1409,8 @@
       "venue": "Hard Rock Stadium",
       "location": "Miami Gardens, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=eyM7QUODW6c"
     },
     {
       "id": "401872956",
@@ -1374,7 +1441,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=sqOhOfjHhaI"
     },
     {
       "id": "401872955",
@@ -1389,7 +1457,8 @@
       "venue": "Northwest Stadium",
       "location": "Landover, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=j8mZDG_M7cs"
     },
     {
       "id": "401872958",
@@ -1404,7 +1473,8 @@
       "venue": "Levi's Stadium",
       "location": "Santa Clara, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=7ngu-tT0PQs"
     },
     {
       "id": "401872959",
@@ -1419,7 +1489,8 @@
       "venue": "Raymond James Stadium",
       "location": "Tampa, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=PwKZhQg5n6w"
     },
     {
       "id": "401872960",
@@ -1434,7 +1505,8 @@
       "venue": "Maracan\u00c3\u00a3 Stadium",
       "location": "Rio De Janeiro, Brazil",
       "neutralSite": true,
-      "note": "NFL Rio Game"
+      "note": "NFL Rio Game",
+      "recapUrl": "https://www.youtube.com/watch?v=7gWPdESD1og"
     },
     {
       "id": "401872961",
@@ -1449,7 +1521,8 @@
       "venue": "Caesars Superdome",
       "location": "New Orleans, LA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=xcj0NwyEJUk"
     },
     {
       "id": "401872962",
@@ -1464,7 +1537,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=EL-uDgYSYlI"
     },
     {
       "id": "401872963",
@@ -1479,7 +1553,8 @@
       "venue": "Soldier Field",
       "location": "Chicago, IL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=KScULet1ves"
     },
     {
       "id": "401872964",
@@ -1494,7 +1569,8 @@
       "venue": "Huntington Bank Field",
       "location": "Cleveland, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=qJn2zHTs9BY"
     },
     {
       "id": "401872965",
@@ -1509,7 +1585,8 @@
       "venue": "Tottenham Hotspur Stadium",
       "location": "London, England",
       "neutralSite": true,
-      "note": "NFL London Games"
+      "note": "NFL London Games",
+      "recapUrl": "https://www.youtube.com/watch?v=VSkRsq4Tlfg"
     },
     {
       "id": "401872973",
@@ -1524,7 +1601,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=1MzoImgClWQ"
     },
     {
       "id": "401872971",
@@ -1555,7 +1633,8 @@
       "venue": "Soldier Field",
       "location": "Chicago, IL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=IlcC1zFWyVw"
     },
     {
       "id": "401872969",
@@ -1570,7 +1649,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=a2zogEoiXV0"
     },
     {
       "id": "401872967",
@@ -1616,7 +1696,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=h6eywSmXaCI"
     },
     {
       "id": "401872968",
@@ -1631,7 +1712,8 @@
       "venue": "Raymond James Stadium",
       "location": "Tampa, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=13AbO1AEq1E"
     },
     {
       "id": "401872974",
@@ -1646,7 +1728,8 @@
       "venue": "U.S. Bank Stadium",
       "location": "Minneapolis, MN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=YHo13wCIHT4"
     },
     {
       "id": "401872976",
@@ -1661,7 +1744,8 @@
       "venue": "Allegiant Stadium",
       "location": "Paradise, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=UH-pYLB0KQ4"
     },
     {
       "id": "401872977",
@@ -1676,7 +1760,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=a0oq3jtgsvE"
     },
     {
       "id": "401872975",
@@ -1691,7 +1776,8 @@
       "venue": "Levi's Stadium",
       "location": "Santa Clara, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=3T1_zYMHPaQ"
     },
     {
       "id": "401872978",
@@ -1706,7 +1792,8 @@
       "venue": "Bank of America Stadium",
       "location": "Charlotte, NC",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=sD0WZLGybRw"
     },
     {
       "id": "401872979",
@@ -1721,7 +1808,8 @@
       "venue": "Caesars Superdome",
       "location": "New Orleans, LA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=8qB8fHEgpkg"
     },
     {
       "id": "401872980",
@@ -1736,7 +1824,8 @@
       "venue": "AT&T Stadium",
       "location": "Arlington, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=OmJqJI7pJpI"
     },
     {
       "id": "401872981",
@@ -1751,7 +1840,8 @@
       "venue": "Tottenham Hotspur Stadium",
       "location": "London, England",
       "neutralSite": true,
-      "note": "NFL London Games"
+      "note": "NFL London Games",
+      "recapUrl": "https://www.youtube.com/watch?v=WXw2IIj01Sg"
     },
     {
       "id": "401872982",
@@ -1766,7 +1856,8 @@
       "venue": "Hard Rock Stadium",
       "location": "Miami Gardens, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=veMELeUzxeo"
     },
     {
       "id": "401872986",
@@ -1812,7 +1903,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=p_DHFA3Sfys"
     },
     {
       "id": "401872985",
@@ -1827,7 +1919,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=padeBx3DEdM"
     },
     {
       "id": "401872984",
@@ -1842,7 +1935,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=K4ZVwiL_Tf4"
     },
     {
       "id": "401872988",
@@ -1873,7 +1967,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=EjqZq2newqk"
     },
     {
       "id": "401872991",
@@ -1888,7 +1983,8 @@
       "venue": "State Farm Stadium",
       "location": "Glendale, AZ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=a7ixKMcIHHs"
     },
     {
       "id": "401872990",
@@ -1903,7 +1999,8 @@
       "venue": "Lambeau Field",
       "location": "Green Bay, WI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=SWAC-z8sGjQ"
     },
     {
       "id": "401872992",
@@ -1918,7 +2015,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=B1hjRUzIduc"
     },
     {
       "id": "401872993",
@@ -1933,7 +2031,8 @@
       "venue": "Mercedes-Benz Stadium",
       "location": "Atlanta, GA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=fVlmow2jCDA"
     },
     {
       "id": "401872994",
@@ -1964,7 +2063,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=6uFD3NGt0GE"
     },
     {
       "id": "401872996",
@@ -1979,7 +2079,8 @@
       "venue": "Wembley Stadium",
       "location": "London, England",
       "neutralSite": true,
-      "note": "NFL London Games"
+      "note": "NFL London Games",
+      "recapUrl": "https://www.youtube.com/watch?v=SQT1S7J4s-o"
     },
     {
       "id": "401872999",
@@ -1994,7 +2095,8 @@
       "venue": "Mercedes-Benz Stadium",
       "location": "Atlanta, GA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=H82sLvw_lcU"
     },
     {
       "id": "401872997",
@@ -2009,7 +2111,8 @@
       "venue": "Huntington Bank Field",
       "location": "Cleveland, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=agBZnbbPCq0"
     },
     {
       "id": "401873003",
@@ -2024,7 +2127,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=MJZhpnKoY7E"
     },
     {
       "id": "401873001",
@@ -2071,7 +2175,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=7x-qq154bgs"
     },
     {
       "id": "401873002",
@@ -2086,7 +2191,8 @@
       "venue": "Raymond James Stadium",
       "location": "Tampa, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=vf4ksuXiQ1M"
     },
     {
       "id": "401873004",
@@ -2101,7 +2207,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=kXX4xq2el10"
     },
     {
       "id": "401873006",
@@ -2116,7 +2223,8 @@
       "venue": "GEHA Field at Arrowhead Stadium",
       "location": "Kansas City, MO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=B5OVcasfeTU"
     },
     {
       "id": "401873005",
@@ -2147,7 +2255,8 @@
       "venue": "Lambeau Field",
       "location": "Green Bay, WI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=5xB0vJWbJG4"
     },
     {
       "id": "401873008",
@@ -2162,7 +2271,8 @@
       "venue": "Levi's Stadium",
       "location": "Santa Clara, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=EM4Bq_uqLQ0"
     },
     {
       "id": "401873010",
@@ -2193,7 +2303,8 @@
       "venue": "Stade de France",
       "location": "Saint-Denis, France",
       "neutralSite": true,
-      "note": "NFL Paris Game"
+      "note": "NFL Paris Game",
+      "recapUrl": "https://www.youtube.com/watch?v=wz6HQi6XPDc"
     },
     {
       "id": "401873017",
@@ -2208,7 +2319,8 @@
       "venue": "Mercedes-Benz Stadium",
       "location": "Atlanta, GA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=6PDASNSZQFI"
     },
     {
       "id": "401873012",
@@ -2223,7 +2335,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=LJRRMbR4BrE"
     },
     {
       "id": "401873018",
@@ -2238,7 +2351,8 @@
       "venue": "Bank of America Stadium",
       "location": "Charlotte, NC",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=KHLfLsKZlRg"
     },
     {
       "id": "401873016",
@@ -2269,7 +2383,8 @@
       "venue": "U.S. Bank Stadium",
       "location": "Minneapolis, MN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=4PyjDuD7-4I"
     },
     {
       "id": "401873015",
@@ -2284,7 +2399,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=iXW84N92-vE"
     },
     {
       "id": "401873013",
@@ -2299,7 +2415,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=_4OJ6iu8K1I"
     },
     {
       "id": "401873019",
@@ -2314,7 +2431,8 @@
       "venue": "State Farm Stadium",
       "location": "Glendale, AZ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=ELahNguVTLM"
     },
     {
       "id": "401873020",
@@ -2329,7 +2447,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=r3NBIs-ABLA"
     },
     {
       "id": "401873021",
@@ -2344,7 +2463,8 @@
       "venue": "Allegiant Stadium",
       "location": "Paradise, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=7RnrZzPJUJ0"
     },
     {
       "id": "401873022",
@@ -2359,7 +2479,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=dIfN83Krivs"
     },
     {
       "id": "401873009",
@@ -2374,7 +2495,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=6Hdk00wyWZk"
     },
     {
       "id": "401873023",
@@ -2389,7 +2511,8 @@
       "venue": "Lambeau Field",
       "location": "Green Bay, WI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=L6m1RUIXLB4"
     },
     {
       "id": "401873026",
@@ -2420,7 +2543,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=fZ27uy5PB7I"
     },
     {
       "id": "401873024",
@@ -2435,7 +2559,8 @@
       "venue": "AT&T Stadium",
       "location": "Arlington, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=5qorFNyHsiM"
     },
     {
       "id": "401873030",
@@ -2450,7 +2575,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=pB59Bt0uklY"
     },
     {
       "id": "401873028",
@@ -2465,7 +2591,8 @@
       "venue": "EverBank Stadium",
       "location": "Jacksonville, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=R7zUguz0Aag"
     },
     {
       "id": "401873029",
@@ -2480,7 +2607,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=-fuyn2BZZAI"
     },
     {
       "id": "401873027",
@@ -2495,7 +2623,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=_tkkFK0248w"
     },
     {
       "id": "401873025",
@@ -2510,7 +2639,8 @@
       "venue": "Raymond James Stadium",
       "location": "Tampa, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=lGnOFwQPXD4"
     },
     {
       "id": "401873032",
@@ -2525,7 +2655,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Z5w0O7Jprdk"
     },
     {
       "id": "401873033",
@@ -2540,7 +2671,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Tj71A_YItgE"
     },
     {
       "id": "401873034",
@@ -2571,7 +2703,8 @@
       "venue": "Northwest Stadium",
       "location": "Landover, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=40wesZPReUc"
     },
     {
       "id": "401873036",
@@ -2586,7 +2719,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=j8XRNpYOsos"
     },
     {
       "id": "401873037",
@@ -2601,7 +2735,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=TRUoUtxPZIU"
     },
     {
       "id": "401873038",
@@ -2616,7 +2751,8 @@
       "venue": "Santiago Bernab\u00c3\u00a9u",
       "location": "Madrid, Spain",
       "neutralSite": true,
-      "note": "NFL Madrid Game"
+      "note": "NFL Madrid Game",
+      "recapUrl": "https://www.youtube.com/watch?v=IFMku2Sz3bA"
     },
     {
       "id": "401873041",
@@ -2631,7 +2767,8 @@
       "venue": "Bank of America Stadium",
       "location": "Charlotte, NC",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=owBZ7u9L6B8"
     },
     {
       "id": "401873040",
@@ -2646,7 +2783,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Wb-pcRK-LH8"
     },
     {
       "id": "401873045",
@@ -2661,7 +2799,8 @@
       "venue": "GEHA Field at Arrowhead Stadium",
       "location": "Kansas City, MO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=wlsz9L78_o8"
     },
     {
       "id": "401873042",
@@ -2676,7 +2815,8 @@
       "venue": "Hard Rock Stadium",
       "location": "Miami Gardens, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=cfpgrM5JfsQ"
     },
     {
       "id": "401873039",
@@ -2691,7 +2831,8 @@
       "venue": "Caesars Superdome",
       "location": "New Orleans, LA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=yidVkmPmxcU"
     },
     {
       "id": "401873044",
@@ -2722,7 +2863,8 @@
       "venue": "Northwest Stadium",
       "location": "Landover, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=N9qwPsA9FI0"
     },
     {
       "id": "401873046",
@@ -2737,7 +2879,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=04k2ARJ05UU"
     },
     {
       "id": "401873047",
@@ -2752,7 +2895,8 @@
       "venue": "Levi's Stadium",
       "location": "Santa Clara, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=sNQJenFh30k"
     },
     {
       "id": "401873049",
@@ -2783,7 +2927,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=de07dP1hlt8"
     },
     {
       "id": "401873050",
@@ -2798,7 +2943,8 @@
       "venue": "Soldier Field",
       "location": "Chicago, IL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=O1fZ6Zkabgc"
     },
     {
       "id": "401873051",
@@ -2861,7 +3007,8 @@
       "venue": "Mercedes-Benz Stadium",
       "location": "Atlanta, GA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=IeXG9UkMiI0"
     },
     {
       "id": "401873056",
@@ -2876,7 +3023,8 @@
       "venue": "Huntington Bank Field",
       "location": "Cleveland, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=DJaODmVRaUo"
     },
     {
       "id": "401873060",
@@ -2891,7 +3039,8 @@
       "venue": "Lambeau Field",
       "location": "Green Bay, WI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=l8WKDp6IfQA"
     },
     {
       "id": "401873059",
@@ -2906,7 +3055,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=8qPlVF26TS4"
     },
     {
       "id": "401873055",
@@ -2921,7 +3071,8 @@
       "venue": "Caesars Superdome",
       "location": "New Orleans, LA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=kpYlWvU7zjY"
     },
     {
       "id": "401873054",
@@ -2952,7 +3103,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=j_qGDlVME2g"
     },
     {
       "id": "401873061",
@@ -2967,7 +3119,8 @@
       "venue": "State Farm Stadium",
       "location": "Glendale, AZ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=1208aE3TLNY"
     },
     {
       "id": "401873062",
@@ -2982,7 +3135,8 @@
       "venue": "Allegiant Stadium",
       "location": "Las Vegas, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=2vwjrJF6RxQ"
     },
     {
       "id": "401873063",
@@ -2997,7 +3151,8 @@
       "venue": "AT&T Stadium",
       "location": "Arlington, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=bqEz0JMZhOA"
     },
     {
       "id": "401873064",
@@ -3012,7 +3167,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=9hbvNzp5qSI"
     },
     {
       "id": "401873065",
@@ -3027,7 +3183,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=iXTg27Lenug"
     },
     {
       "id": "401873066",
@@ -3042,7 +3199,8 @@
       "venue": "NRG Stadium",
       "location": "Houston, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=E4M4HIAfJl4"
     },
     {
       "id": "401873070",
@@ -3073,7 +3231,8 @@
       "venue": "Bank of America Stadium",
       "location": "Charlotte, NC",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=wdlsXc0by8U"
     },
     {
       "id": "401873071",
@@ -3088,7 +3247,8 @@
       "venue": "Soldier Field",
       "location": "Chicago, IL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=TAvO7hOMR70"
     },
     {
       "id": "401873073",
@@ -3103,7 +3263,8 @@
       "venue": "AT&T Stadium",
       "location": "Arlington, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=8oWgHgf_c_w"
     },
     {
       "id": "401873072",
@@ -3118,7 +3279,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=PWphJLZ89e4"
     },
     {
       "id": "401873067",
@@ -3133,7 +3295,8 @@
       "venue": "GEHA Field at Arrowhead Stadium",
       "location": "Kansas City, MO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=WwsNx--B79g"
     },
     {
       "id": "401873069",
@@ -3164,7 +3327,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=gvZYsXcr_6g"
     },
     {
       "id": "401873075",
@@ -3179,7 +3343,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=i13fzifkiE8"
     },
     {
       "id": "401873076",
@@ -3194,7 +3359,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=9ORFm2xTKNs"
     },
     {
       "id": "401873077",
@@ -3209,7 +3375,8 @@
       "venue": "Estadio Banorte",
       "location": "Mexico City, Mexico",
       "neutralSite": true,
-      "note": "NFL Mexico City Game"
+      "note": "NFL Mexico City Game",
+      "recapUrl": "https://www.youtube.com/watch?v=ceMTl2eqYDA"
     },
     {
       "id": "401873078",
@@ -3224,7 +3391,8 @@
       "venue": "Northwest Stadium",
       "location": "Landover, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=C3ZJX7on7OE"
     },
     {
       "id": "401873079",
@@ -3239,7 +3407,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=__40m4hxmdA"
     },
     {
       "id": "401873081",
@@ -3254,7 +3423,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=6mDrkExeNSY"
     },
     {
       "id": "401873080",
@@ -3269,7 +3439,8 @@
       "venue": "AT&T Stadium",
       "location": "Arlington, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=jXmdND-z0_8"
     },
     {
       "id": "401873082",
@@ -3300,7 +3471,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=MafaSaRZiBg"
     },
     {
       "id": "401873087",
@@ -3315,7 +3487,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=q_oHaSZLQ4Y"
     },
     {
       "id": "401873086",
@@ -3345,7 +3518,8 @@
       "venue": "NRG Stadium",
       "location": "Houston, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=2UOGxHxrq1w"
     },
     {
       "id": "401873088",
@@ -3376,7 +3550,8 @@
       "venue": "Hard Rock Stadium",
       "location": "Miami Gardens, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Y9Ne4bTAgPg"
     },
     {
       "id": "401873084",
@@ -3391,7 +3566,8 @@
       "venue": "U.S. Bank Stadium",
       "location": "Minneapolis, MN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=PZbioPAkTXA"
     },
     {
       "id": "401873090",
@@ -3406,7 +3582,8 @@
       "venue": "EverBank Stadium",
       "location": "Jacksonville, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Avdf5AnKaFc"
     },
     {
       "id": "401873092",
@@ -3421,7 +3598,8 @@
       "venue": "State Farm Stadium",
       "location": "Glendale, AZ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=ARgv6d60ExE"
     },
     {
       "id": "401873091",
@@ -3436,7 +3614,8 @@
       "venue": "Levi's Stadium",
       "location": "Santa Clara, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=aVuLEYcBGtQ"
     },
     {
       "id": "401873093",
@@ -3467,7 +3646,8 @@
       "venue": "Raymond James Stadium",
       "location": "Tampa, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=xKogXztzgqM"
     },
     {
       "id": "401873096",
@@ -3482,7 +3662,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Aqp5ymHFC0o"
     },
     {
       "id": "401873098",
@@ -3497,7 +3678,8 @@
       "venue": "Mercedes-Benz Stadium",
       "location": "Atlanta, GA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=faARBmYfDtM"
     },
     {
       "id": "401873100",
@@ -3512,7 +3694,8 @@
       "venue": "Soldier Field",
       "location": "Chicago, IL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=JeCHKnM9n0k"
     },
     {
       "id": "401873097",
@@ -3527,7 +3710,8 @@
       "venue": "Huntington Bank Field",
       "location": "Cleveland, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=M6LbjW0tMg4"
     },
     {
       "id": "401873099",
@@ -3542,7 +3726,8 @@
       "venue": "Caesars Superdome",
       "location": "New Orleans, LA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=PAkhv-yDP8c"
     },
     {
       "id": "401873095",
@@ -3573,7 +3758,8 @@
       "venue": "Raymond James Stadium",
       "location": "Tampa, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=lGe23MskN8Y"
     },
     {
       "id": "401873102",
@@ -3588,7 +3774,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=R_bnzX7wLgg"
     },
     {
       "id": "401873104",
@@ -3603,7 +3790,8 @@
       "venue": "State Farm Stadium",
       "location": "Glendale, AZ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=ZI_ud5eIe1c"
     },
     {
       "id": "401873103",
@@ -3618,7 +3806,8 @@
       "venue": "Empower Field at Mile High",
       "location": "Denver, CO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=OSeIPtGmx6o"
     },
     {
       "id": "401873106",
@@ -3633,7 +3822,8 @@
       "venue": "U.S. Bank Stadium",
       "location": "Minneapolis, MN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=1ptu5AHC09w"
     },
     {
       "id": "401873105",
@@ -3664,7 +3854,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=RwSes5_Izy8"
     },
     {
       "id": "401873108",
@@ -3679,7 +3870,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Oic-NnPrJcU"
     },
     {
       "id": "401873109",
@@ -3710,7 +3902,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=AMUhLubvI1o"
     },
     {
       "id": "401873115",
@@ -3725,7 +3918,8 @@
       "venue": "Bank of America Stadium",
       "location": "Charlotte, NC",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=VaFE-c6bhEA"
     },
     {
       "id": "401873110",
@@ -3740,7 +3934,8 @@
       "venue": "Huntington Bank Field",
       "location": "Cleveland, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=cQYWD4QweFY"
     },
     {
       "id": "401873117",
@@ -3755,7 +3950,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=RgB7X4e9k64"
     },
     {
       "id": "401873111",
@@ -3770,7 +3966,8 @@
       "venue": "Hard Rock Stadium",
       "location": "Miami Gardens, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=zYtbvkhUhps"
     },
     {
       "id": "401873112",
@@ -3785,7 +3982,8 @@
       "venue": "MetLife Stadium",
       "location": "East Rutherford, NJ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=jQQeI2wZGxA"
     },
     {
       "id": "401873114",
@@ -3800,7 +3998,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=G7zDEdu1aeo"
     },
     {
       "id": "401873113",
@@ -3815,7 +4014,8 @@
       "venue": "Northwest Stadium",
       "location": "Landover, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=VXcRodg7YOE"
     },
     {
       "id": "401873118",
@@ -3830,7 +4030,8 @@
       "venue": "Allegiant Stadium",
       "location": "Las Vegas, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=nE0Zjrwqof4"
     },
     {
       "id": "401873119",
@@ -3845,7 +4046,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=iV5xpvlL5TA"
     },
     {
       "id": "401873121",
@@ -3876,7 +4078,8 @@
       "venue": "Levi's Stadium",
       "location": "Santa Clara, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=zxG1F_ojnfU"
     },
     {
       "id": "401873122",
@@ -3907,7 +4110,8 @@
       "venue": "EverBank Stadium",
       "location": "Jacksonville, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=6G8pZ_RmFJI"
     },
     {
       "id": "401873124",
@@ -3922,7 +4126,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=I7XjR4jjWFE"
     },
     {
       "id": "401873125",
@@ -3937,7 +4142,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=NE_wLPHhCcE"
     },
     {
       "id": "401873126",
@@ -3968,7 +4174,8 @@
       "venue": "Bank of America Stadium",
       "location": "Charlotte, NC",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=dypMzlJo25k"
     },
     {
       "id": "401873133",
@@ -3983,7 +4190,8 @@
       "venue": "Lambeau Field",
       "location": "Green Bay, WI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Oy1MzTjWU7M"
     },
     {
       "id": "401873132",
@@ -3998,7 +4206,8 @@
       "venue": "NRG Stadium",
       "location": "Houston, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=7sLxoapGr04"
     },
     {
       "id": "401873130",
@@ -4029,7 +4238,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=HAmST8frwbQ"
     },
     {
       "id": "401873134",
@@ -4044,7 +4254,8 @@
       "venue": "Raymond James Stadium",
       "location": "Tampa, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=J7BMtjDnn74"
     },
     {
       "id": "401873131",
@@ -4059,7 +4270,8 @@
       "venue": "Nissan Stadium",
       "location": "Nashville, TN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=NC6fuHhQTbs"
     },
     {
       "id": "401873127",
@@ -4074,7 +4286,8 @@
       "venue": "Northwest Stadium",
       "location": "Landover, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=c3ZTkL1XTfw"
     },
     {
       "id": "401873135",
@@ -4089,7 +4302,8 @@
       "venue": "State Farm Stadium",
       "location": "Glendale, AZ",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=T1DK0XWFrQI"
     },
     {
       "id": "401873136",
@@ -4104,7 +4318,8 @@
       "venue": "SoFi Stadium",
       "location": "Inglewood, CA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=gPC2OFY3g_s"
     },
     {
       "id": "401873137",
@@ -4119,7 +4334,8 @@
       "venue": "Allegiant Stadium",
       "location": "Paradise, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=gkGh-ljz17E"
     },
     {
       "id": "401873138",
@@ -4134,7 +4350,8 @@
       "venue": "U.S. Bank Stadium",
       "location": "Minneapolis, MN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=y_EQCXt68iE"
     },
     {
       "id": "401873139",
@@ -4165,7 +4382,8 @@
       "venue": "Lincoln Financial Field",
       "location": "Philadelphia, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=RgYkDUNpU20"
     },
     {
       "id": "401873141",
@@ -4180,7 +4398,8 @@
       "venue": "Soldier Field",
       "location": "Chicago, IL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Axi2ZDD1OlE"
     },
     {
       "id": "401873142",
@@ -4211,7 +4430,8 @@
       "venue": "Lumen Field",
       "location": "Seattle, WA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=4S-OBlE3pSU"
     },
     {
       "id": "401873149",
@@ -4226,7 +4446,8 @@
       "venue": "M&T Bank Stadium",
       "location": "Baltimore, MD",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=j6oY1qLPcr4"
     },
     {
       "id": "401873150",
@@ -4241,7 +4462,8 @@
       "venue": "Hard Rock Stadium",
       "location": "Miami Gardens, FL",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=ThtkkfVwkDA"
     },
     {
       "id": "401873148",
@@ -4256,7 +4478,8 @@
       "venue": "Caesars Superdome",
       "location": "New Orleans, LA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=prH9hmNuHlk"
     },
     {
       "id": "401873151",
@@ -4287,7 +4510,8 @@
       "venue": "Allegiant Stadium",
       "location": "Paradise, NV",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=BKL-vXPyBV0"
     },
     {
       "id": "401873153",
@@ -4302,7 +4526,8 @@
       "venue": "GEHA Field at Arrowhead Stadium",
       "location": "Kansas City, MO",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=PcIhkFSZA_k"
     },
     {
       "id": "401873154",
@@ -4317,7 +4542,8 @@
       "venue": "AT&T Stadium",
       "location": "Arlington, TX",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=NedkF2zVDsE"
     },
     {
       "id": "401873155",
@@ -4875,5 +5101,5 @@
       "note": "Flex Game: 1/9 or 1/10"
     }
   ],
-  "recapsUpdatedAt": "2026-12-28T08:20:54+00:00"
+  "recapsUpdatedAt": "2026-12-28T08:21:40+00:00"
 }
