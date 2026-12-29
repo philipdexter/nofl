@@ -4447,7 +4447,8 @@
       "venue": "Lucas Oil Stadium",
       "location": "Indianapolis, IN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=od_-0cyY_Ec"
     },
     {
       "id": "401873147",
@@ -4462,7 +4463,8 @@
       "venue": "U.S. Bank Stadium",
       "location": "Minneapolis, MN",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=Und6KgNjUcM"
     },
     {
       "id": "401873146",
@@ -4477,7 +4479,8 @@
       "venue": "Mercedes-Benz Stadium",
       "location": "Atlanta, GA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=9coafCIkYWY"
     },
     {
       "id": "401873149",
@@ -4556,7 +4559,8 @@
       "venue": "Acrisure Stadium",
       "location": "Pittsburgh, PA",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=LbO2p8FhA5I"
     },
     {
       "id": "401873152",
@@ -4619,7 +4623,8 @@
       "venue": "Ford Field",
       "location": "Detroit, MI",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=rx1GOtYjOzI"
     },
     {
       "id": "401873156",
@@ -5297,5 +5302,5 @@
       "note": ""
     }
   ],
-  "recapsUpdatedAt": "2026-12-28T08:21:40+00:00"
+  "recapsUpdatedAt": "2026-12-29T14:23:24+00:00"
 }
