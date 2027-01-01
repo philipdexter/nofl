@@ -4639,7 +4639,8 @@
       "venue": "Paycor Stadium",
       "location": "Cincinnati, OH",
       "neutralSite": false,
-      "note": ""
+      "note": "",
+      "recapUrl": "https://www.youtube.com/watch?v=gHRX_kkJCtE"
     },
     {
       "id": "401873160",
@@ -5302,5 +5303,5 @@
       "note": ""
     }
   ],
-  "recapsUpdatedAt": "2026-12-29T14:23:24+00:00"
+  "recapsUpdatedAt": "2027-01-01T14:20:25+00:00"
 }
